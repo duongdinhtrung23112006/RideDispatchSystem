@@ -1,6 +1,17 @@
-﻿namespace BuildingBlocks;
+﻿namespace BuildingBlocks.Contracts;
 
-public class Class1
+public enum TripStatus
 {
+    Requested,
+    Matched,
+    InProgress,
+    Completed,
+    Cancelled
+}
 
+public enum DriverStatus
+{
+    Available,
+    Busy,
+    Offline
 }

@@ -4,7 +4,7 @@
     <TargetFramework>net10.0</TargetFramework>
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
-    <UserSecretsId>dotnet-MatchingWorker-0eb59cf0-b4ed-45e1-a268-17ae52562d6b</UserSecretsId>
+    <UserSecretsId>dotnet-MatchingWorker-2a375665-8b3c-48bc-870e-255def64a3b0</UserSecretsId>
   </PropertyGroup>
 
   <ItemGroup>

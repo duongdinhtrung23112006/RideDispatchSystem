@@ -1,0 +1,25 @@
+services:
+  trip-api:
+    build:
+      context: ..
+      dockerfile: src/TripApi/Dockerfile
+    ports:
+      - "8080:8080"
+
+  matching-worker:
+    build:
+      context: ..
+      dockerfile: src/MatchingWorker/Dockerfile
+
+  notification-service:
+    build:
+      context: ..
+      dockerfile: src/NotificationService/Dockerfile
+    ports:
+      - "8081:8080"
+
+  rabbitmq:
+    image: rabbitmq:4-management
+    ports:
+      - "5672:5672"
+      - "15672:15672"

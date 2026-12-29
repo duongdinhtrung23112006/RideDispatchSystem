@@ -1,2 +1,75 @@
 <!doctype html>
-<html lang="vi"><head><meta charset="utf-8"><title>Đăng nhập</title></head><body></body></html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Đăng nhập RideDispatch để bắt đầu và quản lý chuyến đi của bạn.">
+  <title>Đăng nhập | RideDispatch</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="login-page">
+  <header class="site-header">
+    <a class="brand" href="../index.html" aria-label="RideDispatch - Trang chủ">
+      <span class="brand-mark" aria-hidden="true">R</span>
+      <span>Ride<span class="brand-accent">Dispatch</span></span>
+    </a>
+    <a class="text-link" href="../index.html"><span aria-hidden="true">←</span> Về trang chủ</a>
+  </header>
+
+  <main class="login-main">
+    <section class="login-card" aria-labelledby="login-title">
+      <div class="login-welcome">
+        <p class="eyebrow"><span class="status-dot"></span> CHÀO MỪNG BẠN TRỞ LẠI</p>
+        <h1>Mỗi chuyến đi<br>bắt đầu từ <span>đây.</span></h1>
+        <p>Đăng nhập để đặt chuyến và theo dõi hành trình của bạn trên RideDispatch.</p>
+        <div class="login-benefit">
+          <span class="login-benefit-icon" aria-hidden="true">⌁</span>
+          <div>
+            <strong>Hành trình trong tầm tay</strong>
+            <span>Quản lý chuyến đi thuận tiện, dễ dàng.</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="login-form-panel">
+        <div class="login-heading">
+          <p class="eyebrow">TÀI KHOẢN HÀNH KHÁCH</p>
+          <h2 id="login-title">Đăng nhập</h2>
+          <p>Nhập thông tin tài khoản để tiếp tục.</p>
+        </div>
+
+        <form class="login-form">
+          <div class="login-field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" placeholder="ban@example.com" required>
+          </div>
+          <div class="login-field">
+            <label for="password">Mật khẩu</label>
+            <input id="password" name="password" type="password" autocomplete="current-password" placeholder="Nhập mật khẩu" required>
+          </div>
+          <label class="remember-option" for="remember">
+            <input id="remember" name="remember" type="checkbox">
+            <span>Ghi nhớ đăng nhập</span>
+          </label>
+          <button class="button button-primary login-submit" type="button" disabled>Đăng nhập</button>
+          <p class="login-status" role="status">Chức năng xác thực sẽ được kết nối ở bước tiếp theo.</p>
+        </form>
+
+        <div class="login-divider"><span>AN TOÀN &amp; TIỆN LỢI</span></div>
+        <p class="login-security"><span aria-hidden="true">✓</span> Thông tin tài khoản của bạn luôn được bảo vệ.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer login-footer">
+    <a class="brand footer-brand" href="../index.html">
+      <span class="brand-mark" aria-hidden="true">R</span>
+      <span>Ride<span class="brand-accent">Dispatch</span></span>
+    </a>
+    <p>© 2026 RideDispatchSystem · Đồ án hệ thống điều phối chuyến đi</p>
+  </footer>
+</body>
+</html>

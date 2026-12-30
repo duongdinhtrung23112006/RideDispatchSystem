@@ -1,2 +1,130 @@
 <!doctype html>
-<html lang="vi"><head><meta charset="utf-8"><title>Đặt chuyến</title></head><body></body></html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Tạo yêu cầu chuyến đi với RideDispatch.">
+  <title>Đặt chuyến | RideDispatch</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/booking.css">
+</head>
+<body class="booking-page">
+  <header class="site-header">
+    <a class="brand" href="../index.html" aria-label="RideDispatch - Trang chủ">
+      <span class="brand-mark" aria-hidden="true">R</span>
+      <span>Ride<span class="brand-accent">Dispatch</span></span>
+    </a>
+    <nav class="main-nav" aria-label="Điều hướng chính">
+      <a class="nav-link" href="../index.html">Trang chủ</a>
+      <a class="nav-link" href="trip-history.html">Chuyến đi</a>
+      <a class="button button-outline" href="login.html">Đăng nhập</a>
+    </nav>
+  </header>
+
+  <main class="booking-main">
+    <div class="booking-page-heading">
+      <p class="eyebrow"><span class="status-dot"></span> ĐẶT CHUYẾN</p>
+      <h1>Bạn muốn đi <span class="text-accent">đâu?</span></h1>
+      <p>Nhập hành trình và chọn loại xe phù hợp với bạn.</p>
+    </div>
+
+    <div class="booking-layout">
+      <section class="booking-card" aria-labelledby="trip-details-title">
+        <div class="booking-section-heading">
+          <span class="booking-step">1</span>
+          <div>
+            <h2 id="trip-details-title">Thông tin hành trình</h2>
+            <p>Cho chúng tôi biết điểm đón và điểm đến.</p>
+          </div>
+        </div>
+
+        <form class="booking-form">
+          <div class="route-fields">
+            <div class="route-indicator" aria-hidden="true">
+              <span class="route-dot"></span>
+              <span class="route-connector"></span>
+              <span class="route-square"></span>
+            </div>
+            <div class="route-inputs">
+              <div class="booking-field">
+                <label for="pickup">Điểm đón</label>
+                <input id="pickup" name="pickup" type="text" autocomplete="street-address" placeholder="Nhập địa chỉ đón" required>
+              </div>
+              <div class="booking-field">
+                <label for="destination">Điểm đến</label>
+                <input id="destination" name="destination" type="text" placeholder="Bạn muốn đi đâu?" required>
+              </div>
+            </div>
+          </div>
+
+          <div class="booking-field">
+            <label for="departure-time">Thời gian khởi hành</label>
+            <input id="departure-time" name="departure-time" type="datetime-local">
+            <span class="field-hint">Để trống nếu bạn muốn đi ngay.</span>
+          </div>
+
+          <fieldset class="vehicle-options">
+            <legend>Chọn loại xe</legend>
+            <div class="vehicle-list">
+              <label class="vehicle-option">
+                <input type="radio" name="vehicle" value="motorbike" checked>
+                <span class="vehicle-icon" aria-hidden="true">⌁</span>
+                <span class="vehicle-details"><strong>Xe máy</strong><small>1 hành khách</small></span>
+                <span class="vehicle-fare">Ước tính sau</span>
+              </label>
+              <label class="vehicle-option">
+                <input type="radio" name="vehicle" value="car">
+                <span class="vehicle-icon vehicle-icon-car" aria-hidden="true">▰</span>
+                <span class="vehicle-details"><strong>Ô tô</strong><small>Tối đa 4 hành khách</small></span>
+                <span class="vehicle-fare">Ước tính sau</span>
+              </label>
+            </div>
+          </fieldset>
+
+          <button class="button button-primary booking-submit" type="button" disabled>
+            Xác nhận đặt chuyến <span aria-hidden="true">→</span>
+          </button>
+          <p class="booking-status" role="status">Tạo chuyến và tính giá sẽ khả dụng khi kết nối dịch vụ điều phối.</p>
+        </form>
+      </section>
+
+      <aside class="booking-aside" aria-label="Thông tin đặt chuyến">
+        <div class="route-preview" aria-hidden="true">
+          <span class="preview-road preview-road-one"></span>
+          <span class="preview-road preview-road-two"></span>
+          <span class="preview-road preview-road-three"></span>
+          <span class="preview-route"></span>
+          <span class="preview-pin preview-pin-start">A</span>
+          <span class="preview-pin preview-pin-end">B</span>
+          <span class="preview-car">↗</span>
+        </div>
+        <div class="aside-content">
+          <span class="aside-kicker">ĐƠN GIẢN &amp; THUẬN TIỆN</span>
+          <h2>Chuyến đi của bạn, theo cách dễ dàng hơn.</h2>
+          <ul class="booking-benefits">
+            <li><span aria-hidden="true">✓</span> Chọn điểm đón và điểm đến</li>
+            <li><span aria-hidden="true">✓</span> Chọn phương tiện phù hợp</li>
+            <li><span aria-hidden="true">✓</span> Theo dõi chuyến đi sau khi xác nhận</li>
+          </ul>
+        </div>
+        <div class="booking-help">
+          <span class="help-icon" aria-hidden="true">?</span>
+          <p>Cần hỗ trợ?<br><a href="trip-history.html">Xem các chuyến đi của bạn</a></p>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer booking-footer">
+    <a class="brand footer-brand" href="../index.html">
+      <span class="brand-mark" aria-hidden="true">R</span>
+      <span>Ride<span class="brand-accent">Dispatch</span></span>
+    </a>
+    <p>© 2026 RideDispatchSystem · Đồ án hệ thống điều phối chuyến đi</p>
+    <a class="footer-link" href="trip-history.html">Lịch sử chuyến đi <span aria-hidden="true">→</span></a>
+  </footer>
+</body>
+</html>
